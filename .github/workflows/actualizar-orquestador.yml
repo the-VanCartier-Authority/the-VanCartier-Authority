@@ -1,0 +1,41 @@
+name: Actualizar Orquestador
+
+# Actualiza SOLO las secciones públicas de orquestador-data.json
+# (conteos públicos de GitHub + disponibilidad de modelos de HF).
+# La sección kaggle NUNCA se toca aquí: la actualiza Muse con sesión.
+# Sin secretos: usa el GITHUB_TOKEN del propio workflow.
+on:
+  schedule:
+    - cron: '30 21 * * *' # 15:30 CST (UTC-6)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Sincronizar con main
+        run: git pull --rebase origin main
+      - name: Actualizar datos públicos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/actualizar-orquestador.mjs
+      - name: Commit y push si cambió algo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- orquestador-data.json; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git add orquestador-data.json
+          git commit -m "Actualizar datos públicos del Orquestador (workflow)"
+          git push origin main || (git pull --rebase origin main && git push origin main)
