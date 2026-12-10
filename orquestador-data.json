@@ -18,7 +18,7 @@
     {
       "id": "P4",
       "status": "pendiente",
-      "text": "Activar R2 en la cuenta vladvblack696."
+      "text": "R2 no se activa: GitHub Releases cubre los artefactos."
     },
     {
       "id": "P5",
@@ -74,8 +74,8 @@
     },
     {
       "if_fails": "GitHub Releases",
-      "status": "P4 por activar",
-      "then_use": "Cloudflare R2"
+      "status": "P5 por activar",
+      "then_use": "MinIO local"
     },
     {
       "if_fails": "Secretos en la nube",
@@ -242,24 +242,6 @@
       "verified_iso": "2026-12-04"
     },
     {
-      "cost": "$0 en el tier previsto • egress gratis",
-      "data": [
-        "Función única: cajón de artefactos terminados (APKs, releases, respaldos)",
-        "Activación: cuenta vladvblack696 (P4)",
-        "Activación guiada, una sola vez"
-      ],
-      "fallback": "GitHub Releases • MinIO local",
-      "id": "cloudflare-r2",
-      "module": "build-engine",
-      "note": "Cuenta verificada; solo falta encender R2.",
-      "org": "Cuenta vladvblack696",
-      "platform": "Cloudflare R2",
-      "role": "Alternativa • Artefactos",
-      "status": "Pendiente",
-      "verified": "—",
-      "verified_iso": null
-    },
-    {
       "cost": "Según programa",
       "data": [
         "Verificado en el inventario KB §9",
@@ -384,12 +366,12 @@
       "cost": "$0 en planes actuales",
       "data": [
         "Cuenta verificada en el inventario KB",
-        "R2 se activa en esta cuenta cuando se cierre P4"
+        "El panel vive en Cloudflare Pages"
       ],
-      "fallback": "— (R2 es el siguiente producto)",
+      "fallback": "GitHub Pages • muse.ai",
       "id": "cloudflare",
       "module": "extensions",
-      "note": "Plataforma verificada; R2 es el siguiente producto por activar.",
+      "note": "Plataforma verificada; el panel vive aquí (Cloudflare Pages).",
       "org": "DNS / Edge / Workers",
       "platform": "Cloudflare",
       "role": "Principal • Edge",
@@ -490,11 +472,11 @@
   "meta": {
     "data_url": "https://raw.githubusercontent.com/the-VanCartier-Authority/the-VanCartier-Authority/main/orquestador-data.json",
     "fallback_label": "Datos verificados 4–5 dic 2026",
-    "footer_note": "GitLab, R2, NÚCLEO y AMD listos para activarse en una sesión. Todo lo demás ya tiene principal + alternativa.",
+    "footer_note": "GitLab, NÚCLEO y AMD listos para activarse en una sesión. R2 no se activa: GitHub lo cubre. Todo lo demás ya tiene principal + alternativa.",
     "health": "10 de 11 plataformas verificadas — Inventario KB §9 — verificación 4 dic 2026. NVIDIA confirmado 5 dic, mismo resultado.",
     "kpis": {
       "cost_mvp_usd_per_month": 0,
-      "decisions_pending": 11,
+      "decisions_pending": 10,
       "modules": 6,
       "platforms_verified": "10 de 11",
       "repos_github": 36
