@@ -68,7 +68,7 @@
       "then_use": "Runner local / GitLab CI"
     },
     {
-      "if_fails": "AWS GPU (quota 0)",
+      "if_fails": "GPU AWS",
       "status": "Operativo hoy",
       "then_use": "Kaggle / Colab / NVIDIA BUILD"
     },
@@ -262,7 +262,7 @@
       "cost": "$0 • Trial $300 NO activado",
       "data": [
         "Exactamente 2 proyectos: VVC EDGE CONTROL y VVC-VIBE-AGENTS-ACADEMY",
-        "Crédito de prueba de $300 ofrecido y deliberadamente sin activar"
+        "Crédito de prueba de $300 ofrecido, sin activar"
       ],
       "fallback": "Azure • AWS",
       "id": "google-cloud",
@@ -329,7 +329,7 @@
     {
       "cost": "$0 con runner local",
       "data": [
-        "Función única prevista: espejo automático de GitHub + segunda opinión de CI",
+        "Función única prevista: espejo automático de GitHub + segunda opinión de CI — continuidad si GitHub cae",
         "Runner local, sin tarjeta",
         "Se configura una vez, guiado, y opera solo"
       ],
