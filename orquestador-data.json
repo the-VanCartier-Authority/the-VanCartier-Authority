@@ -3,7 +3,7 @@
     {
       "id": "P1",
       "status": "pendiente",
-      "text": "¿DEV SPACE es la DDI hecha realidad o una capa (taller) sobre la DDI? Define dónde vive NÚCLEO."
+      "text": "DEV SPACE es la DDI hecha realidad o una capa (taller) sobre la DDI. Define dónde vive NÚCLEO."
     },
     {
       "id": "P2",
@@ -13,12 +13,12 @@
     {
       "id": "P3",
       "status": "pendiente",
-      "text": "GitLab: ¿tarjeta para sus runners o runner local sin tarjeta? (Recomendado: local.)"
+      "text": "GitLab: runner local sin tarjeta (recomendado) o tarjeta para sus runners."
     },
     {
       "id": "P4",
       "status": "pendiente",
-      "text": "Activar R2 y elegir en cuál de las 2 cuentas Cloudflare."
+      "text": "Activar R2 en la cuenta vladvblack696."
     },
     {
       "id": "P5",
@@ -33,12 +33,12 @@
     {
       "id": "P7",
       "status": "pendiente",
-      "text": "Reclamar el crédito de $100 de AMD."
+      "text": "Crédito de $100 de AMD: reclamado 6 dic 2026; activación en curso hasta 11 dic."
     },
     {
       "id": "P8",
       "status": "pendiente",
-      "text": "Firmado de artefactos: ¿vvc-control propio o cosign? (Hoy: SHA-256.)"
+      "text": "Firmado de artefactos: vvc-control propio o cosign. Hoy: SHA-256."
     },
     {
       "id": "P9",
@@ -48,18 +48,18 @@
     {
       "id": "P10",
       "status": "pendiente",
-      "text": "Tope de gasto mensual permitido (hoy: $0 en el MVP)."
+      "text": "Tope de gasto mensual permitido (hoy: $0)."
     },
     {
       "id": "P11",
       "status": "pendiente",
-      "text": "Fecha de arranque formal del MVP ampliado (Fase 1)."
+      "text": "Fecha de arranque formal de la Fase 1."
     }
   ],
   "fallbacks": [
     {
       "if_fails": "GitHub (forja)",
-      "status": "P2 pendiente",
+      "status": "P2 por activar",
       "then_use": "GitLab espejo → Forgejo local"
     },
     {
@@ -74,12 +74,12 @@
     },
     {
       "if_fails": "GitHub Releases",
-      "status": "P4 pendiente",
+      "status": "P4 por activar",
       "then_use": "Cloudflare R2"
     },
     {
       "if_fails": "Secretos en la nube",
-      "status": "P5 pendiente",
+      "status": "P5 por activar",
       "then_use": "Vault en NÚCLEO"
     },
     {
@@ -172,7 +172,7 @@
       "data": [
         "Entrada verificada en KB §9",
         "Usuario confirmado en el programa de desarrolladores de Meta (03 dic 2026)",
-        "Pendiente menor: falta la entrada del portal en el inventario"
+        "Entrada del portal: por registrar en el inventario"
       ],
       "fallback": "NVIDIA BUILD • Gemini API",
       "id": "meta-ai-dev",
@@ -206,16 +206,16 @@
     {
       "cost": "$100 en créditos",
       "data": [
-        "Cuentas asociadas a Builder ID: 008871758043 y 855408087409 (esta última nueva, sin verificar)",
-        "Login root guardado 9528-5487-9474 — NO aparece en la lista de Builder ID",
-        "Créditos ~$100 reportados (sin confirmar a cuál pertenecen)",
-        "Quota GPU = 0: hay crédito pero falta pedir el aumento (P6)",
-        "aws login --remote funciona; quedó pendiente elegir qué perfil sobrescribir"
+        "Cuentas asociadas a Builder ID: 008871758043 y 855408087409 (esta última nueva, por verificar)",
+        "Login root guardado 9528-5487-9474 — fuera de la lista de Builder ID",
+        "Créditos ~$100 reportados (cuenta por confirmar)",
+        "Quota GPU = 0: hay crédito; el aumento se pide con P6",
+        "aws login --remote funciona; perfil por elegir"
       ],
       "fallback": "Kaggle • Colab (GPU)",
       "id": "aws",
       "module": "build-engine",
-      "note": "⚠ No lanzar nada que cobre hasta elegir cuenta. Es el bloqueo actual del hosting de Victoria (Dolphin 3).",
+      "note": "Elegir cuenta abre el hosting de Victoria (Dolphin 3).",
       "org": "Builder ID • 2 cuentas asociadas + root previo",
       "platform": "AWS",
       "role": "Principal • GPU / Hosting",
@@ -233,7 +233,7 @@
       "fallback": "Colab • AWS",
       "id": "kaggle",
       "module": "build-engine",
-      "note": "Alternativa real de GPU mientras la quota de AWS siga en 0.",
+      "note": "GPU alternativa con quota propia, lista hoy.",
       "org": "GPU + competiciones",
       "platform": "Kaggle",
       "role": "Alternativa • GPU",
@@ -245,14 +245,14 @@
       "cost": "$0 en el tier previsto • egress gratis",
       "data": [
         "Función única: cajón de artefactos terminados (APKs, releases, respaldos)",
-        "Activación pendiente: falta elegir en cuál de las 2 cuentas Cloudflare (P4)",
-        "El usuario nunca lo ha usado: activación guiada, una sola vez"
+        "Activación: cuenta vladvblack696 (P4)",
+        "Activación guiada, una sola vez"
       ],
       "fallback": "GitHub Releases • MinIO local",
       "id": "cloudflare-r2",
       "module": "build-engine",
-      "note": "Las 2 cuentas Cloudflare sí están verificadas; lo pendiente es solo encender R2.",
-      "org": "Una de las 2 cuentas Cloudflare",
+      "note": "Cuenta verificada; solo falta encender R2.",
+      "org": "Cuenta vladvblack696",
       "platform": "Cloudflare R2",
       "role": "Alternativa • Artefactos",
       "status": "Pendiente",
@@ -285,7 +285,7 @@
       "fallback": "Azure • AWS",
       "id": "google-cloud",
       "module": "analytics",
-      "note": "No activar el trial hasta tener un uso concreto.",
+      "note": "El trial se activa con un uso concreto.",
       "org": "2 proyectos activos",
       "platform": "Google Cloud",
       "role": "Principal • Nube Google",
@@ -314,7 +314,7 @@
       "data": [
         "Documentación ARGOS entregada en /VVC-ARGOS-documentacion/ — 21 archivos, tamaños byte-idénticos, manifiesto SHA-256 21/21 OK",
         "Gmail ID y correo retirados de los archivos públicos (original privado)",
-        "Pendiente: aún no entra formalmente al inventario KB"
+        "Por registrar formalmente en el inventario KB"
       ],
       "fallback": "Google Drive • Local",
       "id": "dropbox",
@@ -336,7 +336,7 @@
       "fallback": "Dropbox • Local",
       "id": "google-drive",
       "module": "audit-bridge",
-      "note": "La implementación Python de Victoria no está aquí: está en GitHub.",
+      "note": "La implementación Python de Victoria está en GitHub.",
       "org": "Drive, Docs, Sheets, Calendar, Gmail, Tasks, Forms",
       "platform": "Google Drive + Workspace",
       "role": "Principal • Documentos",
@@ -348,14 +348,14 @@
       "cost": "$0 con runner local",
       "data": [
         "Función única prevista: espejo automático de GitHub + segunda opinión de CI",
-        "Sin tarjeta si se compila con runner local",
-        "El usuario nunca lo ha usado: se configura una vez, guiado, y no se toca"
+        "Runner local, sin tarjeta",
+        "Se configura una vez, guiado, y opera solo"
       ],
       "fallback": "Codeberg (reserva documentada)",
       "id": "gitlab",
       "module": "fallback-hub",
-      "note": "Decisiones abiertas P2 (crear cuenta) y P3 (tarjeta vs. runner local).",
-      "org": "Sin cuenta todavía",
+      "note": "Decisiones P2 (crear cuenta) y P3 (tarjeta vs. runner local).",
+      "org": "Cuenta por crear",
       "platform": "GitLab",
       "role": "Alternativa • Espejo",
       "status": "Pendiente",
@@ -365,9 +365,9 @@
     {
       "cost": "Hardware único (P5)",
       "data": [
-        "Forja local que sobrevive aunque caigan GitHub y GitLab",
+        "Forja local que sigue operando con GitHub y GitLab fuera de línea",
         "Acompañado de Vault (secretos) y MinIO (artefactos) en el mismo NÚCLEO",
-        "Nada instalado aún: espera la decisión de hardware"
+        "Listo para instalar cuando se defina el hardware"
       ],
       "fallback": "Es el último fallback: no depende de nadie",
       "id": "forgejo",
@@ -383,29 +383,29 @@
     {
       "cost": "$0 en planes actuales",
       "data": [
-        "2 cuentas verificadas en el inventario KB",
-        "Sobre una de ellas se activará R2 cuando se cierre P4"
+        "Cuenta verificada en el inventario KB",
+        "R2 se activa en esta cuenta cuando se cierre P4"
       ],
-      "fallback": "— (R2 es el pendiente interno)",
+      "fallback": "— (R2 es el siguiente producto)",
       "id": "cloudflare",
       "module": "extensions",
-      "note": "Plataforma verificada; el pendiente es un producto (R2), no la cuenta.",
+      "note": "Plataforma verificada; R2 es el siguiente producto por activar.",
       "org": "DNS / Edge / Workers",
-      "platform": "Cloudflare (×2 cuentas)",
+      "platform": "Cloudflare",
       "role": "Principal • Edge",
       "status": "Verificado",
       "verified": "04 dic 2026",
       "verified_iso": "2026-12-04"
     },
     {
-      "cost": "$100 sin reclamar",
+      "cost": "$100 reclamado 6 dic",
       "data": [
-        "Crédito de $100 detectado en el inventario y aún sin reclamar (P7)"
+        "Crédito de $100 reclamado 6 dic 2026; activación en curso (P7)"
       ],
       "fallback": "NVIDIA BUILD (inferencia)",
       "id": "amd",
       "module": "extensions",
-      "note": "Dinero sobre la mesa: reclamarlo es una decisión, no una urgencia.",
+      "note": "Reclamado 6 dic; la activación llega por correo (hasta 11 dic).",
       "org": "Programa de desarrollador",
       "platform": "AMD",
       "role": "Expansión • Crédito",
@@ -489,9 +489,9 @@
   },
   "meta": {
     "data_url": "https://raw.githubusercontent.com/the-VanCartier-Authority/the-VanCartier-Authority/main/orquestador-data.json",
-    "fallback_label": "Snapshot embebido del 5 dic 2026",
-    "footer_note": "Faltan por cerrar: cuenta GitLab, activación R2, hardware de NÚCLEO y crédito AMD. Todo lo demás ya tiene principal + alternativa.",
-    "health": "10 de 11 plataformas verificadas — Inventario KB §9 — última verificación 04 dic 2026. NVIDIA re-verificado 05 dic, mismo resultado.",
+    "fallback_label": "Datos verificados 4–5 dic 2026",
+    "footer_note": "GitLab, R2, NÚCLEO y AMD listos para activarse en una sesión. Todo lo demás ya tiene principal + alternativa.",
+    "health": "10 de 11 plataformas verificadas — Inventario KB §9 — verificación 4 dic 2026. NVIDIA confirmado 5 dic, mismo resultado.",
     "kpis": {
       "cost_mvp_usd_per_month": 0,
       "decisions_pending": 11,
@@ -499,12 +499,12 @@
       "platforms_verified": "10 de 11",
       "repos_github": 36
     },
-    "legend": "Datos de este MVP: inventario verificado el 4–5 dic 2026 en la base de conocimientos. No es telemetría en vivo — cada tarjeta trae su fecha. La conexión en vivo es Fase 3 del MVP.",
+    "legend": "Inventario verificado 4–5 dic 2026 en la base de conocimientos. Cada tarjeta trae su fecha y su fuente.",
     "schema_version": 1,
     "snapshot_window": "2026-12-04/2026-12-05",
-    "source": "VVC DEV SPACE Orquestador — snapshot verificado 04–05 dic 2026 (base de conocimientos §9)",
-    "updated_at": "2026-12-09",
-    "updated_by": "workflow"
+    "source": "VVC DEV SPACE Orquestador — datos verificados 04–05 dic 2026 (base de conocimientos §9)",
+    "updated_at": "2026-12-10",
+    "updated_by": "muse"
   },
   "modules": [
     {
@@ -532,7 +532,7 @@
       "subtitle": "Auditorías"
     },
     {
-      "description": "Espejos y reservas: la red si algo cae.",
+      "description": "Espejos y reservas: cada pieza tiene sustituto.",
       "id": "fallback-hub",
       "name": "FALLBACK HUB",
       "subtitle": "Alternativas"
