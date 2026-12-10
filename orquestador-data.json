@@ -422,21 +422,45 @@
         "id": "santa-2026",
         "measurements": [
           {
+            "label": "C17-1",
+            "score": 180674,
+            "status": "Complete",
+            "verified": "2026-12-10"
+          },
+          {
+            "label": "C9-2",
+            "score": 181105,
+            "status": "Complete",
+            "verified": "2026-12-10"
+          },
+          {
             "label": "V5 (oficial)",
             "score": 181758,
             "status": "Complete",
-            "verified": "2026-12-08"
+            "verified": "2026-12-10"
           },
           {
-            "label": "V4 (oficial)",
-            "score": 187061,
+            "label": "C9-1",
+            "score": 182030,
             "status": "Complete",
-            "verified": "2026-12-04"
+            "verified": "2026-12-10"
+          },
+          {
+            "label": "C17-2",
+            "score": 183117,
+            "status": "Complete",
+            "verified": "2026-12-10"
+          },
+          {
+            "label": "V1",
+            "score": 185191,
+            "status": "Complete",
+            "verified": "2026-12-10"
           }
         ],
         "name": "Santa 2026 — The Elf Calculator",
         "status": "abierta",
-        "verified": "2026-12-08"
+        "verified": "2026-12-10"
       },
       {
         "deadlines": {
@@ -447,26 +471,27 @@
         "name": "Generalist Gaming Agents",
         "prize_usd": 50000,
         "status": "en estudio",
-        "teams": 1631,
-        "verified": "2026-12-04"
+        "teams": 2301,
+        "verified": "2026-12-10"
       },
       {
         "closed": "2026-12-02",
         "final": {
-          "participants": 7142,
+          "participants": 8230,
           "private_rank": 4005,
           "private_score": 0.13,
           "public_rank": 3402,
-          "public_score": 0.17
+          "public_score": 0.17,
+          "teams": 7142
         },
         "id": "gemma-4",
         "name": "Gemma 4 — ARGOS",
         "status": "cerrada",
-        "verified": "2026-12-04"
+        "verified": "2026-12-10"
       }
     ],
     "note": "Esta sección SOLO la actualiza Muse (trabajo diario con sesión de Kaggle). El workflow de GitHub nunca la toca.",
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-10",
     "updated_by": "muse"
   },
   "meta": {
