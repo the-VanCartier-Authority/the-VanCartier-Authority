@@ -118,15 +118,15 @@
       "checked": {
         "litert-community/gemma-4-E2B-it-litert-lm": {
           "available": true,
-          "checked_at": "2026-12-11"
+          "checked_at": "2026-12-12"
         },
         "hexgrad/Kokoro-82M": {
           "available": true,
-          "checked_at": "2026-12-11"
+          "checked_at": "2026-12-12"
         },
         "nvidia/parakeet-tdt-0.6b-v3": {
           "available": true,
-          "checked_at": "2026-12-11"
+          "checked_at": "2026-12-12"
         }
       },
       "cost": "$0",
@@ -510,7 +510,7 @@
     "schema_version": 1,
     "snapshot_window": "2026-12-04/2026-12-05",
     "source": "VVC DEV SPACE Orquestador — datos verificados 04–05 dic 2026 (base de conocimientos §9)",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "updated_by": "workflow"
   },
   "modules": [
